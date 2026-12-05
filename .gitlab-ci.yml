@@ -12,7 +12,7 @@ variables:
 
 deploy:
   stage: test
-  image: tiltdev/tilt:v0.33.14@sha256:786d1871ba04c18519efa3ee4ab53b84241da7970e076deed87a5f5a3da75aee
+  image: tiltdev/tilt:v0.38.0@sha256:049aed0e4494ad2490e653b5686c1e60947c0db43f956a7beaee51d562814bb0
   timeout: 10m
   script:
     - PROD=1 tilt ci
