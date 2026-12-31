@@ -1,6 +1,6 @@
 module gitlab.com/davedamoon/dinghy/backend
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/aws/aws-sdk-go v1.53.7
@@ -44,6 +44,6 @@ require (
 	github.com/xrash/smetrics v0.0.0-20240312152122-5f08fbb34913 // indirect
 	golang.org/x/net v0.22.0 // indirect
 	golang.org/x/sys v0.18.0 // indirect
-	golang.org/x/text v0.15.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20240318140521-94a12d6c2237 // indirect
 )
